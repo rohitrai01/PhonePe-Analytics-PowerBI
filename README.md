@@ -89,8 +89,7 @@ This repository contains a **Power BI dashboard project** analyzing PhonePe’s 
 PhonePe_Dashboard/
 │
 ├── Phone_pay project.pdf           # Exported Power BI report (multi-page)
-├── README.md                       # This file
-└── Phonepe-final-dataset           # Sample datasets 
+├── README.md                       # This file 
 ```
 
 ---
